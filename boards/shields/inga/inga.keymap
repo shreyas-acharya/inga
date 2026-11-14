@@ -7,6 +7,7 @@
 #include <dt-bindings/zmk/pointing.h>
 #include "combos/modifiers.dtsi"
 #include "combos/battery_indicator.dtsi"
+#include "combos/layer_navigation.dtsi"
 
 // Macros
 #define KEYS_L 0 1 2 3 4 10 11 12 13 14 20 21 22 23 24 30 31
@@ -16,13 +17,7 @@
 
 / {
     combos {
-        compatible = "zmk,combos";
-	// Battery
-	combo_battery {
-            timeout-ms = <100>;
-	    key-positions = <30 31>;
-	    bindings = <&ind_bat>;
-	};
+	compatible = "zmk,combos";
     };
 
     keymap {
