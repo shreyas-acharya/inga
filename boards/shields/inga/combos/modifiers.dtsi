@@ -8,12 +8,16 @@ combos {
         bindings = <&kp RGUI>;
     };
     combo_esc_left {
-        timeout-ms = <100>;
+        timeout-ms = <50>;
+        require-prior-idle-ms = <150>;
+        layers = <0 1 2>;
 	key-positions = <2 3>;
 	bindings = <&kp ESC>;
     };
     combo_esc_right {
-        timeout-ms = <100>;
+        timeout-ms = <50>;
+        require-prior-idle-ms = <150>;
+        layers = <0 1 2>;
         key-positions = <6 7>;
 	bindings = <&kp ESC>;
     };
@@ -38,12 +42,16 @@ combos {
 	bindings = <&kp RSHFT>;
     };
     combo_alt_left {
-        timeout-ms = <100>;
+        timeout-ms = <50>;
+        require-prior-idle-ms = <150>;
+        layers = <0 1 2>;
 	key-positions = <1 2>;
 	bindings = <&kp LALT>;
     };
     combo_alt_right {
-        timeout-ms = <100>;
+        timeout-ms = <50>;
+        require-prior-idle-ms = <150>;
+        layers = <0 1 2>;
 	key-positions = <7 8>;
 	bindings = <&kp RALT>;
     };
@@ -58,12 +66,16 @@ combos {
         bindings = <&kp RC(RSHFT)>;
     };
     combo_alt_shift_left {
-        timeout-ms = <100>;
+        timeout-ms = <50>;
+        require-prior-idle-ms = <150>;
+        layers = <0 1 2>;
 	key-positions = <11 2>;
 	bindings = <&kp LA(LSHFT)>;
     };
     combo_alt_shift_right {
-        timeout-ms = <100>;
+        timeout-ms = <50>;
+        require-prior-idle-ms = <150>;
+        layers = <0 1 2>;
 	key-positions = <18 7>;
 	bindings = <&kp RA(RSHFT)>;
     };
