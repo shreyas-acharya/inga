@@ -85,8 +85,8 @@
 	utility_layer {
             bindings = <
 		// ┌────────┬──────────────┬──────────────┬───────────────┬──────┐   ┌────────────┬──────────┬──────────┬──────────┬──────┐  
-		// │        │   LEFT CLK   │   MOUSE UP   │    RIGHT CLK  │      │   │   VOL UP   │          │     ⇑    │          │      
-		      &none     &mkp LCLK    &mmv MOVE_UP      &mkp RCLK   &none      &kp C_VOL_UP    &none    &kp UP       &none    &none
+		// │        │   LEFT CLK   │   MOUSE UP   │    RIGHT CLK  │      │   │   VOL UP   │          │     ⇑    │   DEL    │
+		      &none     &mkp LCLK    &mmv MOVE_UP      &mkp RCLK   &none      &kp C_VOL_UP    &none    &kp UP       &kp DEL    &none
 		// ├────────┼──────────────┼──────────────┼───────────────┼──────┤   ├────────────┼──────────┼──────────┼──────────┼──────┤ 
 		// │  CAPS  │  MOUSE LEFT  │  MOUSE DOWN  │  MOUSE RIGHT  │      │   │    MUTE    │     ⇐    │     ⇓    │     ⇒    │      │
 		    &kp CAPS &mmv MOVE_LEFT &mmv MOVE_DOWN &mmv MOVE_RIGHT &none       &kp C_MUTE   &kp LEFT   &kp DOWN   &kp RIGHT  &none 

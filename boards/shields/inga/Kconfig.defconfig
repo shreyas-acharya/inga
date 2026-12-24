@@ -1,7 +1,7 @@
 if SHIELD_INGA_LEFT
 
 config ZMK_KEYBOARD_NAME
-    default "inga"
+    default "Inga"
 
 config ZMK_SPLIT_ROLE_CENTRAL
     default y

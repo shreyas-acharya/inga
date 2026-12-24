@@ -9,12 +9,12 @@ combos {
     };
     combo_esc_left {
         timeout-ms = <100>;
-	key-positions = <22 23>;
+	key-positions = <2 3>;
 	bindings = <&kp ESC>;
     };
     combo_esc_right {
         timeout-ms = <100>;
-        key-positions = <26 27>;
+        key-positions = <6 7>;
 	bindings = <&kp ESC>;
     };
     combo_ctrl_left {
@@ -39,12 +39,12 @@ combos {
     };
     combo_alt_left {
         timeout-ms = <100>;
-	key-positions = <21 22>;
+	key-positions = <1 2>;
 	bindings = <&kp LALT>;
     };
     combo_alt_right {
         timeout-ms = <100>;
-	key-positions = <27 28>;
+	key-positions = <7 8>;
 	bindings = <&kp RALT>;
     };
     combo_ctrl_shift_left {
@@ -59,12 +59,12 @@ combos {
     };
     combo_alt_shift_left {
         timeout-ms = <100>;
-	key-positions = <11 22>;
+	key-positions = <11 2>;
 	bindings = <&kp LA(LSHFT)>;
     };
     combo_alt_shift_right {
         timeout-ms = <100>;
-	key-positions = <18 27>;
+	key-positions = <18 7>;
 	bindings = <&kp RA(RSHFT)>;
     };
 };
